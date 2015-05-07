@@ -1,5 +1,4 @@
-#User Story 1
-As a user, I can scan the barcode of a grocery item 
+#As a user, I can scan the barcode of a grocery item 
 So that the item description will be added into the inventory
 
 ##Acceptance Criteria
@@ -7,8 +6,7 @@ So that the item description will be added into the inventory
 - When product information cannot be found, show an error message for a few seconds and go back to scanning mode (unless we are implementing the manual entry in the same sprint, then user should go to manual entry)
 ? what if the product images are not correct - not handled at the moment, user can just cancel the addition
 
-#User Story 2
-As a user, I can view the grocery items that I have at home
+#As a user, I can view the grocery items that I have at home
 So that I can plan my grocery shopping
 
 ##Acceptance Criteria
